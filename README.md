@@ -172,3 +172,17 @@ smallest version that works. Do not write code until I approve the plan.
 ECC is built by [Affaan Mustafa](https://github.com/affaan-m) and is open source under the MIT license. This guide is unofficial and isn't affiliated with ECC or Anthropic.
 
 Made by [@alihaidar.dev](https://www.instagram.com/alihaidar.dev/).
+
+---
+
+### What next? · شو بعد؟
+
+- ⭐ Star this repo if it helped, so more people find it.
+- Follow [@alihaidar.dev](https://www.instagram.com/alihaidar.dev/) on Instagram or [TikTok](https://www.tiktok.com/@alihaidar.dev) for the next free guide.
+- All my free guides: [github.com/alihaidar2950](https://github.com/alihaidar2950?tab=repositories)
+
+<div dir="rtl">
+
+إذا فادك، حطّ ⭐ عالـrepo، وتابعني عَ [إنستغرام](https://www.instagram.com/alihaidar.dev/) أو [تيك توك](https://www.tiktok.com/@alihaidar.dev) لتوصلك الأداة الجاية ببلاش.
+
+</div>
